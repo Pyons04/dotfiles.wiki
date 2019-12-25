@@ -29,3 +29,19 @@ NeoBundle[NeoBundle](https://github.com/Shougo/neobundle.vim#if-you-are-using-un
 ## 矢印キーの利用
 
 WSL上のvimはなぜか矢印キーが使えない。（vim以外の動作では通常通り使用可能。）どうしても必要なら```set term=builtin_ansi```を.vimrcに追記すれば利用可能だが、その代わりairlineの表示がぶっ壊れる。
+
+## Language Server Protocol
+
+***セキュリティの観点から禁止されていないことを確認すること。***
+この.vimrcではcoc.nvimを利用してLSPを使用している。ただし、この設定だけでは利用できず、この[solargraph](https://github.com/neoclide/coc-solargraph#install)のReadme.mdにあるように必ず、gemのインストールを行ったあと、vim側の設定を行う。
+
+## git cloneから適用
+dotfilesをgit cloneしても、.bashrcや.vimrcはcd ~のディレクトリしか見に行かないので、dotfiles以下にあるファイルは参照されない。
+代わりにシンボリックリンクを張って、cd ~直下にあるように見せかける。
+
+```
+ln -sf ~/dotfiles/.vimrc ~/.vimrc
+ln -sf ~/dotfiles/.bashrc ~/.bashrc
+```
+
+
