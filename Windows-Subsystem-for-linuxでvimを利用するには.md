@@ -1,0 +1,31 @@
+## Terminal
+TerminalはCmderを使う。
+
+* 展開場所はおそらく、```C:\Program Files\cmder```で良い。
+
+* プロパティーから必ず権限者モードで実行するようにしておく。
+
+* Settingsからフォントを変更しておく。[Myrica-MM](https://github.com/pomutemu/milly/blob/master/Myrica-MM.ttf)をWindowsにインストールしてMain console fontとAlternative fontを両方こちらに変更する。
+
+*```C:\Program Files\cmder\config\user_profile.cmd```を編集して```wsl.exe```を追記することで、起動後すぐにLinuxが立ち上がった状態にできる。
+
+## .bashrc
+
+WSLでは起動時に.bashrcを読みにいかない。.bashrcを読ませるには.bash_profile(こちらは読み込まれる)に以下のスクリプトを追加する必要がある。
+```
+if [[ -f ~/.bashrc ]] ; then
+      . ~/.bashrc           
+fi                          
+```
+
+## lang
+言語はかならずexport LANG=en_US.UTF-8に設定する。（自分の.bashrcにも追記してある。）
+ export LANG=ja_JP.utf8を設定するとvimの日本語表記がぶっ壊れる。
+
+## Package Manager
+
+NeoBundle[NeoBundle](https://github.com/Shougo/neobundle.vim#if-you-are-using-unixlinux-or-mac-os-x)を利用する。利用にあたっては先に```sh ./install.sh```を実行すること。
+
+## 矢印キーの利用
+
+WSL上のvimはなぜか矢印キーが使えない。（vim以外の動作では通常通り使用可能。）どうしても必要なら```set term=builtin_ansi```を.vimrcに追記すれば利用可能だが、その代わりairlineの表示がぶっ壊れる。
