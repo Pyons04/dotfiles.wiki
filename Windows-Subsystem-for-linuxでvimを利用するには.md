@@ -7,7 +7,7 @@ TerminalはCmderを使う。
 
 * Settingsからフォントを変更しておく。[Myrica-MM](https://github.com/pomutemu/milly/blob/master/Myrica-MM.ttf)をWindowsにインストールしてMain console fontとAlternative fontを両方こちらに変更する。
 
-*```C:\Program Files\cmder\config\user_profile.cmd```を編集して```wsl.exe```を追記することで、起動後すぐにLinuxが立ち上がった状態にできる。
+* ```C:\Program Files\cmder\config\user_profile.cmd```を編集して```wsl.exe```を追記することで、起動後すぐにLinuxが立ち上がった状態にできる。
 
 ## .bashrc
 
@@ -24,7 +24,7 @@ fi
 
 ## Package Manager
 
-NeoBundle[NeoBundle](https://github.com/Shougo/neobundle.vim#if-you-are-using-unixlinux-or-mac-os-x)を利用する。利用にあたっては先に```sh ./install.sh```を実行すること。
+[NeoBundle](https://github.com/Shougo/neobundle.vim#if-you-are-using-unixlinux-or-mac-os-x)を利用する。利用にあたっては先に```sh ./install.sh```を実行すること。
 
 ## 矢印キーの利用
 
