@@ -38,6 +38,8 @@ WSL上のvimはなぜか矢印キーが使えない。（vim以外の動作で�
 
 使用する言語別にこの後の作業が異なるが、Rubyの場合[solargraph](https://github.com/neoclide/coc-solargraph#install)のReadme.mdにあるように必ず、gemのインストールを行ったあと、vim側の設定を行う。
 
+またcoc.nvimはvimの8以上かnvimが必要なので、プリインストールされているvimのバージョンにも注意すること。
+
 ## git cloneから適用
 
 dotfilesをgit cloneしても、.bashrcや.vimrcはcd ~のディレクトリしか見に行かないので、dotfiles以下にあるファイルは参照されない。
