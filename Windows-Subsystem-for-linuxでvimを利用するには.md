@@ -33,9 +33,13 @@ WSL上のvimはなぜか矢印キーが使えない。（vim以外の動作で�
 ## Language Server Protocol
 
 ***セキュリティの観点から禁止されていないことを確認すること。***
-この.vimrcではcoc.nvimを利用してLSPを使用している。ただし、この設定だけでは利用できず、この[solargraph](https://github.com/neoclide/coc-solargraph#install)のReadme.mdにあるように必ず、gemのインストールを行ったあと、vim側の設定を行う。
+
+この.vimrcではcoc.nvimを利用してLSPを使用している。
+
+使用する言語別にこの後の作業が異なるが、Rubyの場合[solargraph](https://github.com/neoclide/coc-solargraph#install)のReadme.mdにあるように必ず、gemのインストールを行ったあと、vim側の設定を行う。
 
 ## git cloneから適用
+
 dotfilesをgit cloneしても、.bashrcや.vimrcはcd ~のディレクトリしか見に行かないので、dotfiles以下にあるファイルは参照されない。
 代わりにシンボリックリンクを張って、cd ~直下にあるように見せかける。
 
